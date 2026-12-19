@@ -3,7 +3,7 @@
 Endcord Mobile's CustomRPC as a standalone plugin, with presets and up to five RPCs at once. Needs endcord or a client with the same plugin interface.
 Not yet tested on a phone. Turn off the built-in CustomRPC before using this one.
 
-Install address: `https://raw.githubusercontent.com/<you>/<repository>/main/`
+Install address: `https://raw.githubusercontent.com/AizenCoder1/CustomRpcPlus/main/`
 
 Build: `npm install && npm run build`. License: GPL-3.0-or-later.
 
